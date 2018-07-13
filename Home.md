@@ -44,7 +44,7 @@ find volunteer opportunities outside of my immediate community
 
 <https://leafletjs.com/> *JS* JavaScript library for interactive maps
 
-## HH7:
+### HH7:
 bookmark opportunities I am interested in
 
 tbd - dependent on how we present the list of opportunities. Million list making libraries out there.
@@ -91,7 +91,7 @@ partner with high impact volunteer organizations whose mission aligns with our c
 
 This feels more like an HTML presentation and search challenge.
 
-## HH15:
+### HH15:
 tracks a company's CSR actions
 
 This is a modified time tracking challenge <https://github.com/LLNL/Task-Time-Tracker> *JS*
@@ -124,25 +124,25 @@ Responsive design and mobile first design out to address this.
 Also need authentication and encrypted connections.
 <https://strapi.io/> *Node* offers an admin panel, authentication, and connections to authentication providers (fb, goog, twtr)
  
-### H21:
+### HH21:
 use a system to time track
 
-[Evently](#evently) or [[HH15|#hh15]] seems like it would do the trick here but as in HH17 we need to establish how exactly we track time and who is tracking.
+[Evently](#evently) or [HH15](#hh15) seems like it would do the trick here but as in HH17 we need to establish how exactly we track time and who is tracking.
 
-### H22:
+### HH22:
 see metrics on volunteer reliability
 
 
 
-### H23:
+### HH23:
 
-### H24:
+### HH24:
 
-### H25:
+### HH25:
 
-### H26:
+### HH26:
 
-### H27:
+### HH27:
 
 ### HH32:
 
