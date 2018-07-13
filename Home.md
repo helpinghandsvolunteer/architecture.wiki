@@ -29,99 +29,99 @@ automates a lot of the bookkeeping overhead of volunteer coordinating like atten
 
 See: [Evently](#evently) in HH2
 
-#HH4:
+## HH4:
 curate more volunteers for events, so that my spots are filled
 
 See: HH2[Django Wedding](#django-wedding), HH2[Evently](#evently) in HH2
 
-##HH5:
+## HH5:
 upload event pictures to my posting
 
 <https://fineuploader.com/> *JS* S3, Azure integration. Image previews & sizing.
 
-##HH6:
+## HH6:
 find volunteer opportunities outside of my immediate community
 
 <https://leafletjs.com/> *JS* JavaScript library for interactive maps
 
-##HH7:
+## HH7:
 bookmark opportunities I am interested in
 
 tbd - dependent on how we present the list of opportunities. Million list making libraries out there.
 <http://t3js.org/examples/todo/> *JS* is one of a million examples of a list maker
 
-##HH8:
+## HH8:
 find something easily to get my volunteering out of the way
 
 This is a broad UX request
 
 Could be interpreted for strong search capabilities so [Fuzzy Search](#fuzzy)
 
-##HH9:
+## HH9:
 read about the great work other people are doing in my company
 
 I think this is another list library application - we are looking for filtered lists by friend or simply seeing a list of volunteers associated with an opportunity-object
 
-##HH10:
+## HH10:
 share their experiences as a volunteer
 
 <http://js-socials.com/> is a *JS* jQuery plugin that enables great social sharing
 <https://sharingbuttons.io/> is a Javascript-less social sharing that is probably the most performant option
 
-#HH11:
+## HH11:
 check opportunities from my phone
 
 <https://moffjs.com/> is a mobile-first *JS* library that is geared towards mobile-first design.
 
 <https://css-tricks.com/snippets/css/complete-guide-grid/> CSS Grid is another option for creating responsive sites that is super performant.
 
-#HH12:
+## HH12:
 entice more people to become volunteers because I'm not sure if they're aware of such events
 
 I think this is a list application or a social share application for users
 
-#HH13:
+## HH13:
 measure my individual volunteer impact in comparison with my peers
 
 <http://justgage.com/> *JS* is a cool JS gauge-making library
 <https://d3js.org/> *JS* is the complicated grand daddy of data viz
 
-#HH14:
+## HH14:
 partner with high impact volunteer organizations whose mission aligns with our companies goals
 
 This feels more like an HTML presentation and search challenge.
 
-#HH15:
+## HH15:
 tracks a company's CSR actions
 
 This is a modified time tracking challenge <https://github.com/LLNL/Task-Time-Tracker> *JS*
 
-#HH16: 
+## HH16: 
 present the value of volunteer activities to my shareholders
 
 See HH15 and modify a field(s) for monetary valuation etc and add a tabulation function
 
-#HH17:
+## HH17:
 automatically told who is and isn't doing their part
 
 There are a lot of attendance tracking libraries, but we need to close the loop and figure out who and how attendance is marked - does the nonprofit track the attendance from a short list of RSVPs? Then we can use our wedding planning apps.
 
-#HH18:
+## HH18:
 evaluate companies based on their potential to supply the volunteers
 
 I think this is just creating a profile page for each company with some drillable stats on their employee volunteer pool.
 
-#HH19:
+## HH19:
 network and establish relationships with corporate CSRs and volunteers
 
 The social share and connection buttons might be helpful for creating connections and leveraging other sites.
 
-HH20:
+## HH20:
 manage my volunteer efforts from my smartphone
 
 Responsive design and mobile first design out to address this.
 
-##H32:
+## HH32:
 
 <https://gionkunz.github.io/chartist-js/> *JS* Lightweight charting/graphing library
 
