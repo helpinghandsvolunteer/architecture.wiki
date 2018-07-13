@@ -27,12 +27,12 @@ Includes live chat, real-time itinerary update, and a map for planning routes
 ### HH3:
 automates a lot of the bookkeeping overhead of volunteer coordinating like attendance tracking, headcounts, and communications in a single place:
 
-See: [Evently](#evently) in HH2
+See: [HH2](#hh2) Evently
 
 ### HH4:
 curate more volunteers for events, so that my spots are filled
 
-See: HH2[Django Wedding](#django-wedding), HH2[Evently](#evently) in HH2
+See: [HH2](#hh2) Django Wedding, Evently
 
 ### HH5:
 upload event pictures to my posting
@@ -55,7 +55,7 @@ find something easily to get my volunteering out of the way
 
 This is a broad UX request
 
-Could be interpreted for strong search capabilities so [Fuzzy Search](#fuzzy)
+Could be interpreted as seeking strong search capabilities so [HH1](#hh1) Fuzzy Search
 
 ### HH9:
 read about the great work other people are doing in my company
@@ -99,7 +99,7 @@ This is a modified time tracking challenge <https://github.com/LLNL/Task-Time-Tr
 ### HH16: 
 present the value of volunteer activities to my shareholders
 
-See HH15 and modify a field(s) for monetary valuation etc and add a tabulation function
+See [HH15](hh15) and modify a field(s) for monetary valuation etc and add a tabulation function
 
 ### HH17:
 automatically told who is and isn't doing their part
@@ -127,12 +127,15 @@ Also need authentication and encrypted connections.
 ### HH21:
 use a system to time track
 
-[Evently](#evently) or [HH15](#hh15) seems like it would do the trick here but as in HH17 we need to establish how exactly we track time and who is tracking.
+[HH2](#hh2) Evently or [HH15](#hh15) seems like it would do the trick here but as in HH17 we need to establish how exactly we track time and who is tracking.
 
 ### HH22:
 see metrics on volunteer reliability
 
+[HH13](#hh13) d3 library for data visualization
+Or simply use a list with a numeric rating similar to uber concept
 
+Backend requires tabulation, ratings module
 
 ### HH23:
 
