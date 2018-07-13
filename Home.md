@@ -127,7 +127,7 @@ Also need authentication and encrypted connections.
 ### H21:
 use a system to time track
 
-[Evently](#evently) or [HH15]| #hh15] seems like it would do the trick here but as in HH17 we need to establish how exactly we track time and who is tracking.
+[Evently](#evently) or [HH15|#hh15] seems like it would do the trick here but as in HH17 we need to establish how exactly we track time and who is tracking.
 
 ### H22:
 see metrics on volunteer reliability
