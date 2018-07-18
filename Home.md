@@ -138,17 +138,62 @@ Or simply use a list with a numeric rating similar to uber concept
 Backend requires tabulation, ratings module
 
 ### HH23:
+find opportunities to work with my hands
+
+List ought to have some skill requirement indicators
+<https://icons8.com/icon/440/library> for free icons
+
+Search / filter functionality
 
 ### HH24:
+assign events to my guys
+
+This is more of a database type issue with a UI component - need to have "owners" that can connect volunteer-employees with opportunities... do we want to give employers that power in the system, and would they ever be this way in real life? 
 
 ### HH25:
+the volunteer opportunity assigned to me to be planned out logistically
+
+This is back to event planning libraries, [HH2](#hh2) Evently or [HH15](#hh15), with a UI component indicating perhaps meals, locations, maps, transport, time and date
 
 ### HH26:
+tell other people in my company about volunteer opportunities
+
+Social share buttons would work through Fb, Twtr, etc. [HH10](#hh10)
+
+Not sure if we want an internal posting/sharing mechanism (prob not for MVP) 
 
 ### HH27:
+time to be recorded automatically 
+
+Time tracker with the same issue of [HH15](#hh15) - who is recording the time?
+
+### HH28:
+nominate charities
+
+Need a GUI for adding charities to the db
+Eventually would be key to have a lookup function / integrated search engine 
+[DuckDuckGo POST URL for imperfect search results](https://stackoverflow.com/questions/37012469/duckduckgo-api-getting-search-results)
+
+### HH29:
+find an outdoor adventure
+
+Back to icons [HH23](#hh23) in search results for quick lookup or search by keyword
+
+### HH30:
+someone to assign the event to me
+
+[HH24](#hh24) all over again. I guess we can assign CSRs as "admin" to assign roles and oppty's to staff
+
+### HH31:
+see where my company's volunteer efforts stack up
+
+Data Viz charts and d3 library for graphical comparisons. 
+<https://gionkunz.github.io/chartist-js/> *JS* Lightweight charting/graphing library
 
 ### HH32:
+speak at events and promote social volunteerism
 
-<https://gionkunz.github.io/chartist-js/> *JS* Lightweight charting/graphing library
+Not really an in-app thing. We can offer social tools for sharing.
+
 
 ## Data Structures
