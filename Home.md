@@ -1,5 +1,8 @@
 Welcome to the Helping Hands architecture Wiki!
 
+[Read Me]
+[Data Structures](https://github.com/helpinghandsvolunteer/architecture/wiki/Data-Structures)
+
 ## Story-Library Mapping
 
 ### HH1: 
