@@ -1,7 +1,5 @@
 Welcome to the Helping Hands architecture Wiki!
 
-## General Architecture
-
 ## Story-Library Mapping
 
 ### HH1: 
@@ -196,4 +194,3 @@ speak at events and promote social volunteerism
 Not really an in-app thing. We can offer social tools for sharing.
 
 
-## Data Structures
