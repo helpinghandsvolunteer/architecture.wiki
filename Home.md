@@ -6,9 +6,7 @@ Welcome to the Helping Hands architecture Wiki!
 Helping Hands Guidebook
 1. [Context](Context)
 2. [Functional Overview](Functional-Overview)
-3. [Quality Attributes](Quality-Attributes)
-4. [Constraints](Constraints)
-5. [Principles](Principles)
+3. [Quality Principles](Quality-and-Principles)
 6. [Software Architecture](Software-Architecture)
 7. [Code](Code)
 8. [Data](Data)
