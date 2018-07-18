@@ -4,9 +4,9 @@ Welcome to the Helping Hands architecture Wiki!
 *[Data Structures](https://github.com/helpinghandsvolunteer/architecture/wiki/Data-Structures)
 
 Helping Hands Guidebook
-1. [Context]()
-2. [Functional Overview]()
-3. [Quality Attributes]()
+1. [Context](Context)
+2. [Functional Overview](Functional-Overview)
+3. [Quality Attributes](Quality-Attributes)
 4. [Constraints]()
 5. [Principles]()
 6. [Software Architecture]()
