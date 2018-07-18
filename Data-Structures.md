@@ -1,5 +1,8 @@
 ## Data Structures
 
+[Stories](https://github.com/helpinghandsvolunteer/architecture/wiki)
+
+
 Objects 
 
 1. Volunteer
