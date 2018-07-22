@@ -89,10 +89,10 @@ Datetime
 Hours
 
 9. Address
-Owner - Volunteer, AdminCSR, CompanyCSR, Nonprofit, AdminNonprofit, NonprofitEE, Event - belongs to
-Address1, 
-Address2, 
-City, 
-State, 
-Zip,
-Tel
+1. 1. Owner - Volunteer, AdminCSR, CompanyCSR, Nonprofit, AdminNonprofit, NonprofitEE, Event - belongs to
+1. 1. Address1, 
+1. 1. Address2, 
+1. 1. City, 
+1. 1. State, 
+1. 1. Zip,
+1. 1. Tel
