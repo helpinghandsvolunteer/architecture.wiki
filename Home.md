@@ -57,7 +57,7 @@ upload event pictures to my posting
 ### HH6:
 find volunteer opportunities outside of my immediate community
 
-<https://leafletjs.com/> *JS* JavaScript library for interactive maps
+<https://https://www.esri.com/en-us/home/> There is only one option for mapping and spatial representation: **ESRI**
 
 ### HH7:
 bookmark opportunities I am interested in
@@ -185,7 +185,7 @@ Time tracker with the same issue of [HH15](#hh15) - who is recording the time?
 ### HH28:
 nominate charities
 
-Need a GUI for adding charities to the db
+Need a GUI for adding charities to the database.
 Eventually would be key to have a lookup function / integrated search engine 
 [DuckDuckGo POST URL for imperfect search results](https://stackoverflow.com/questions/37012469/duckduckgo-api-getting-search-results)
 
@@ -197,7 +197,7 @@ Back to icons [HH23](#hh23) in search results for quick lookup or search by keyw
 ### HH30:
 someone to assign the event to me
 
-[HH24](#hh24) all over again. I guess we can assign CSRs as "admin" to assign roles and oppty's to staff
+[HH24](#hh24) again. We can assign CSRs as "admin" to assign roles and opportunities to staff.
 
 ### HH31:
 see where my company's volunteer efforts stack up
@@ -208,6 +208,56 @@ Data Viz charts and d3 library for graphical comparisons.
 ### HH32:
 speak at events and promote social volunteerism
 
-Not really an in-app thing. We can offer social tools for sharing.
+Not really an in-app thing. We can offer social tools for sharing such as [this toolkit](https://github.com/darklow/social-share-kit)
 
+### HH33: 
+score  participants and see their records
 
+[Mozaik](https://github.com/plouc/mozaik) is a React library that consists of different dashboard components
+
+### HH34: 
+get contact info & email for donation
+
+[Formsy](https://github.com/formsy/formsy-react/) is a React component library that provides forms with field validation baked in.
+
+For emailing volunteers en masse, [Mailgun](https://www.mailgun.com/) has a great API and tracking information.
+
+### HH35:
+high contrast palette for accessibility
+
+The [libaries and test assets here](https://github.com/brunopulis/awesome-a11y/blob/master/topics/validators.md) provide color blindness testing and accessibility help.
+
+### HH36:
+good online help resources (for our users)
+
+[Spectacle](https://github.com/FormidableLabs/spectacle) is a React-based presentation software that allows for easy sharing of presentations to visitors.
+
+This [React modal component](https://github.com/yjose/reactjs-popup) allows for modals to appear for floating contextual help.
+
+This React modal [Rodal](http://chenjiahan.github.io/rodal/) provides animations with modals.
+
+### HH37:
+share adventures on social media
+
+Here is a collection of [social sharing components](https://github.com/darklow/social-share-kit)
+
+[React-social-sharing](https://www.npmjs.com/package/react-social-sharing) has precanned React components that serve as custom social network buttons.
+
+The [React Photo Gallery](https://github.com/neptunian/react-photo-gallery) provides great image UX.
+
+### HH38: 
+Simple sign on process
+
+Microsoft Azure includes authentication with [Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/app-service-web-tutorial-auth-aad)
+
+[Grommet](https://github.com/grommet/grommet) is a React library that has a number of sign on components for the UI.
+
+## HH39:
+filter opportunities by area
+
+This requires an integration with the ESRI mapping and spatial orientation component in [HH6](#hh6).
+
+## HH40: 
+see if lunch will be provided
+
+Simple icons can indicate this in a visual list, or search libraries can provide this when filtering volunteer opportunities.
