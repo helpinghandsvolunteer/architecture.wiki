@@ -15,7 +15,9 @@ Objects
 8. VolunteerRecord
 9. Address
 
-Data Structure Detail
+<hr/>
+
+## Data Structure Detail
 ### 1. Volunteer
 1. FirstName 
 2. MiddleName
