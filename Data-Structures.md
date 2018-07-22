@@ -16,7 +16,7 @@ Objects
 9. Address
 
 Data Structure Detail
-### 1) Volunteer
+### 1. Volunteer
 1. FirstName 
 2. MiddleName
 3. LastName
@@ -27,7 +27,7 @@ Data Structure Detail
 1. Skills - has many
 1. VolunteerRecord - has many
 
-### 2) AdminCSR
+### 2. AdminCSR
 FirstName
 MiddleName
 LastName
