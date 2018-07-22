@@ -16,7 +16,7 @@ Objects
 9. Address
 
 Data Structure Detail
-_1. Volunteer_
+1. Volunteer_
 FirstName, MiddleName, LastName
 Address - has_one
 CompanyCSR - belongs to
@@ -25,7 +25,7 @@ Password
 Skills - has many
 VolunteerRecord - has many
 
-_2. AdminCSR_
+2. AdminCSR_
 FirstName, MiddleName, LastName
 Address - has one
 CompanyCSR - belongs to
@@ -34,14 +34,14 @@ Password
 Preferences - has many
 VolunteerRecord - has many
 
-_3. CompanyCSR
+3. CompanyCSR
 Name
 Address - has one
 Email
 Website
 AdminCSR - has many
 
-_4. Nonprofit
+4. Nonprofit
 Name
 Address - has one
 Email
@@ -50,7 +50,7 @@ NonprofitAdmin - has many
 NonprofitEE - has many
 Event - has many
 
-_5. NonprofitAdmin
+5. NonprofitAdmin
 FirstName, MiddleName, LastName
 Address - has one
 Nonprofit - belongs to
@@ -59,7 +59,7 @@ Password
 Preferences - has many
 VolunteerRecord - has many
 
-_6. NonprofitEE
+6. NonprofitEE
 FirstName, MiddleName, LastName
 Address - has one
 Nonprofit - belongs to
@@ -68,7 +68,7 @@ Password
 Preferences - has many
 VolunteerRecord - has many
 
-_7. Event
+7. Event
 Skills - has many
 Datetime
 Address - has_one
@@ -78,13 +78,13 @@ Beer boolean
 Nonprofit - has one
 VolunteerRecord - has many
 
-_8. VolunteerRecord
+8. VolunteerRecord
 Event - has one
 Volunteer - has one
 Datetime
 Hours
 
-_9. Address
+9. Address
 Owner - Volunteer, AdminCSR, CompanyCSR, Nonprofit, AdminNonprofit, NonprofitEE, Event - belongs to
 Address1, 
 Address2, 
