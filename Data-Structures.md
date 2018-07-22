@@ -17,9 +17,9 @@ Objects
 
 Data Structure Detail
 1. Volunteer
-FirstName 
-MiddleName
-LastName
+ 1.1. FirstName 
+ 1.2. MiddleName
+ 1.3. LastName
 Address - has_one
 CompanyCSR - belongs to
 Email
