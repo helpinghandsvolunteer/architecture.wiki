@@ -55,7 +55,9 @@ Data Structure Detail
 1. Event - has many
 
 ### 5. NonprofitAdmin
-1. FirstName, MiddleName, LastName
+1. FirstName
+1. MiddleName
+1. LastName
 1. Address - has one
 1. Nonprofit - belongs to
 1. Email
@@ -89,7 +91,8 @@ Data Structure Detail
 1. Hours
 
 ### 9. Address
-1. Owner - Volunteer, AdminCSR, CompanyCSR, Nonprofit, AdminNonprofit, NonprofitEE, Event - belongs to
+1. Owner - Volunteer, AdminCSR, CompanyCSR, Nonprofit, AdminNonprofit, NonprofitEE
+1. Event - belongs to
 1. Address1, 
 1. Address2, 
 1. City, 
