@@ -42,4 +42,10 @@ API Services:
 * Nonprofit Event Creation - interface for front-end engineers to add, edit, and delete new events 
 * User Rank - allows nonprofit to rank and report on volunteers and contribute to a ranking on them, uber-style
 
+### Proposed tech
+* iOS: React Native
+* Android: React Native
+* Web: React/Node
+* Microservices: Python/Flask or Java with Spring Boot/Jersey/Swagger
+* Microservices Database: NoSQL
 
