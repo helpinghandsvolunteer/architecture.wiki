@@ -2,6 +2,7 @@ Welcome to the Helping Hands architecture Wiki!
 
 * [Read Me](https://github.com/helpinghandsvolunteer/architecture)
 * [Data Structures](https://github.com/helpinghandsvolunteer/architecture/wiki/Data-Structures)
+* [Messaging](https://github.com/helpinghandsvolunteer/architecture/wiki/Chat-and-Messaging-Functionality)
 * [Microservices](https://github.com/helpinghandsvolunteer/architecture/wiki/Microservices)
 
 Helping Hands Guidebook
