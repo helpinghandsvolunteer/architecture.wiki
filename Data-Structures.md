@@ -16,18 +16,18 @@ Objects
 9. Address
 
 Data Structure Detail
-1. Volunteer
-  1. FirstName 
-  2. MiddleName
-LastName
-Address - has_one
-CompanyCSR - belongs to
-Email
-Password
-Skills - has many
-VolunteerRecord - has many
+### 1) Volunteer
+1. FirstName 
+2. MiddleName
+3. LastName
+4. Address - has_one
+5. CompanyCSR - belongs to
+6. Email
+1. Password
+1. Skills - has many
+1. VolunteerRecord - has many
 
-2. AdminCSR_
+### 2) AdminCSR
 FirstName
 MiddleName
 LastName
