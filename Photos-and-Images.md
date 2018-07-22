@@ -4,3 +4,12 @@ Image processing is vital if we are allowing users to generate content and uploa
 
 ### Microsoft Azure Photo Processing 
 <https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision>
+This AI offering allows for advanced image screening (for content restriction), automatic labeling and tagging for content, and automatic thumbnail creation.
+
+### React Image Pro
+<https://github.com/nitin42/react-imgpro>
+This React library enables color correction, compression and quality changes, and Instagram-like filter application.
+
+### CamanJS
+<http://camanjs.com/>
+This library provides JS-based image manipulation using HTML5 and the `Canvas` element. This includes image processing for quality, cropping, brightness, color, etc. 
