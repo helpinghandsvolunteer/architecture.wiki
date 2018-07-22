@@ -1,5 +1,9 @@
 Volunteers, nonprofits, and employers may want the opportunity to speak directly to one another. Chat and messaging add-ons can facilitate this without the user needing to leave the app and check a 3rd party application or email. Staying in the app provides an optimal experience and allows users to complete transactions instead of potentially abandoning the search in frustration, cognitive overload, or excessive time commitments for the solution.
 
+### Microsoft Azure Real-Time Chat
+<https://github.com/Microsoft/Build-Mobile-App-with-Chat>
+Azure has a powerful set of tools for enabling real-time chat, including data collection and visualization.
+
 ### React Chat Widget
 <https://github.com/Wolox/react-chat-widget>
 This widget provides an in-app chat skin for React.
