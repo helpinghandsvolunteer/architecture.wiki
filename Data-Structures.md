@@ -17,22 +17,26 @@ Objects
 
 Data Structure Detail
 1. Volunteer_
-FirstName, MiddleName, LastName
-Address - has_one
-CompanyCSR - belongs to
-Email
-Password
-Skills - has many
-VolunteerRecord - has many
+1.1. FirstName 
+1.2. MiddleName
+1.3. LastName
+1.4. Address - has_one
+1.5. CompanyCSR - belongs to
+1.6. Email
+1.7. Password
+1.8. Skills - has many
+1.9. VolunteerRecord - has many
 
 2. AdminCSR_
-FirstName, MiddleName, LastName
-Address - has one
-CompanyCSR - belongs to
-Email
-Password
-Preferences - has many
-VolunteerRecord - has many
+2.1. FirstName
+2.2. MiddleName
+2.3. LastName
+2.4. Address - has one
+2.5. CompanyCSR - belongs to
+2.6. Email
+2.7. Password
+2.8. Preferences - has many
+2.9. VolunteerRecord - has many
 
 3. CompanyCSR
 Name
